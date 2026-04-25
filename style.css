@@ -1,0 +1,4 @@
+body{font-family:Arial;}
+.nav img{width:100px;margin:5px;}
+.gradient{background:linear-gradient(to right,blue,purple);color:white;}
+.bg-image{background-image:url('../images/bg.jpg');background-size:cover;}
